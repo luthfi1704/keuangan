@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catatan Keuangan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>CatatUang</h1>
+            <button id="theme-toggle" aria-label="Toggle Night Mode">🌙</button>
+        </header>
+
+        <main>
+            <section class="summary">
+                <p>Total Saldo Anda</p>
+                <h2 id="balance">Rp 0</h2>
+            </section>
+
+            <section class="form-container">
+                <h3>Tambah Transaksi Baru</h3>
+                <form id="transaction-form">
+                    <div class="form-group">
+                        <label for="deskripsi">Deskripsi</label>
+                        <input type="text" id="deskripsi" placeholder="Cth: Beli Kopi" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="jumlah">Jumlah (Rp)</label>
+                        <input type="number" id="jumlah" placeholder="Cth: 25000" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tipe">Tipe</label>
+                        <select id="tipe" required>
+                            <option value="pengeluaran">Pengeluaran</option>
+                            <option value="pemasukan">Pemasukan</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dompet">Dompet</label>
+                        <select id="dompet" required>
+                            <option value="Mandiri Silver">Mandiri Silver</option>
+                            <option value="Mandiri Blue">Mandiri Blue</option>
+                            <option value="Dana">Dana</option>
+                            <option value="Gopay">Gopay</option>
+                            <option value="Shopeepay">Shopeepay</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="kategori">Kategori</label>
+                        <select id="kategori" required>
+                            <option value="Makanan">Makanan & Minuman</option>
+                            <option value="Transportasi">Transportasi</option>
+                            <option value="Tagihan">Tagihan & Utilitas</option>
+                            <option value="Belanja">Belanja</option>
+                            <option value="Hiburan">Hiburan</option>
+                            <option value="Gaji">Gaji</option>
+                            <option value="Lainnya">Lainnya</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Tambah Transaksi</button>
+                </form>
+            </section>
+
+            <section class="history-container">
+                <h3>Riwayat Transaksi</h3>
+                <ul id="transaction-list">
+                    </ul>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
